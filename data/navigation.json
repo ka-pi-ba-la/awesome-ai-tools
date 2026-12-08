@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "site_count": 1342,
+  "site_count": 1343,
   "category_count": 16,
   "categories": [
     {
@@ -12417,7 +12417,7 @@
     },
     {
       "name": "检测降重",
-      "site_count": 48,
+      "site_count": 49,
       "subcategories": [
         {
           "name": "AIGC检测",
@@ -12859,7 +12859,7 @@
         },
         {
           "name": "降重改写",
-          "site_count": 9,
+          "site_count": 10,
           "sites": [
             {
               "name": "Aibiye",
@@ -12959,6 +12959,19 @@
                 "人工智能率"
               ],
               "detail_url": "https://hao.withai.homes/sites/xueshucha-youdao-2080/"
+            },
+            {
+              "name": "HumanPen / 全稿通",
+              "url": "https://humanpen.net",
+              "description": "文档级原文改写：直接改写 DOCX/PPTX，保留排版表格引用；支持含阿拉伯语在内的 35 种语言原文改写（不是机器翻译）；注册送 100 积分",
+              "tags": [
+                "文档改写",
+                "PPTX",
+                "DOCX",
+                "多语言",
+                "阿拉伯语"
+              ],
+              "detail_url": "https://humanpen.net"
             }
           ]
         }
