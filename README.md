@@ -17,7 +17,7 @@
 - [对话助手（56）](#category-9)
 - [AI翻译（36）](#category-10)
 - [企业服务（88）](#category-11)
-- [检测降重（48）](#category-12)
+- [检测降重（49）](#category-12)
 - [学习资讯（67）](#category-13)
 - [模型平台（100）](#category-14)
 - [综合导航（7）](#category-15)
@@ -6000,7 +6000,7 @@
 
 <a id="category-12"></a>
 
-## 检测降重（48）
+## 检测降重（49）
 
 ### AIGC检测（25）
 
@@ -6211,7 +6211,7 @@
 </tbody>
 </table>
 
-### 降重改写（9）
+### 降重改写（10）
 
 <table>
 <tbody>
@@ -6259,6 +6259,11 @@
 <td><a href="https://xueshucha.youdao.com">学术猹</a></td>
 <td>为高校学生和科研人员提供权威安全高效的论文辅助与文本优化服务</td>
 <td><a href="https://hao.withai.homes/sites/xueshucha-youdao-2080/"><kbd>了解更多</kbd></a></td>
+</tr>
+<tr>
+<td><a href="https://humanpen.net">HumanPen / 全稿通</a></td>
+<td>文档级原文改写：直接改写 DOCX/PPTX，保留排版表格引用；支持含阿拉伯语在内的 35 种语言原文改写（不是机器翻译）；注册送 100 积分</td>
+<td><a href="https://humanpen.net"><kbd>了解更多</kbd></a></td>
 </tr>
 </tbody>
 </table>
