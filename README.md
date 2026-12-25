@@ -2087,6 +2087,11 @@
 <td><a href="https://hao.withai.homes/sites/easyanimate-2523/"><kbd>了解更多</kbd></a></td>
 </tr>
 <tr>
+<td><a href="https://aivd.ai/zh">aivd.ai</a></td>
+<td>按量付费的多模型 AI 视频与图像工作台，聚合 Seedance 2.6（4K 原生音频）、可灵 4.5（45秒）、HappyWan、Veo 3.1 等 60+ 模型，支持支付宝/微信，失败自动退积分</td>
+<td><a href="https://aivd.ai/zh/pricing"><kbd>定价与模型</kbd></a></td>
+</tr>
+<tr>
 <td><a href="https://fun-audio-llm.github.io">FunAudioLLM</a></td>
 <td>增强人类与大型语言模型自然语音交互的框架</td>
 <td><a href="https://hao.withai.homes/sites/funaudiollm-2526/"><kbd>了解更多</kbd></a></td>
