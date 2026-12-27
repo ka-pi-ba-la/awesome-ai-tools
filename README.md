@@ -5003,6 +5003,11 @@
 <td><a href="https://hao.withai.homes/sites/andi-1695/"><kbd>了解更多</kbd></a></td>
 </tr>
 <tr>
+<td><a href="https://iptorch.com/">IPtorch</a></td>
+<td>机械领域专利现有技术检索与逐特征权利要求对照表工具，覆盖 US (1976+) 与 EP (1978+) 全文，并提供免密公开 MCP 接口</td>
+<td><a href="https://iptorch.com/free-patent-search-connector"><kbd>了解更多</kbd></a></td>
+</tr>
+<tr>
 <td><a href="https://myshirtai.com">ShirtAI</a></td>
 <td>可以问答、绘画、导图和文档对话的AI产品</td>
 <td><a href="https://hao.withai.homes/sites/shirtai-1705/"><kbd>了解更多</kbd></a></td>
